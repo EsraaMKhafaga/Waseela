@@ -10,8 +10,12 @@ Waseela aims to create a safe, simple, and supportive digital experience that pr
  
   👩‍💻 Esraa Mohamed Mohamed Mohamed Khafaga — UX Researcher
   👩‍💻 Basmalla Osama Refaat — UX Researcher
+  👨‍💻 Waheed Hazem Waheed Elshamaa — UI Designer
   👨‍💻 Mohamed Hamdi Shafeeq Elmezaien — UI Designer
-  👨‍💻 Waheed Hazem Waheed Elshamaa — UI Designer & Documentation
-
+  👨‍💻 Soma Nasser Abu Zaid Abdellatif — Documentation
+  
 🎓 Instructor
 Eng. Mohamed Kamar
+
+🔗 Project Link
+https://www.figma.com/design/a7aJyOteNeYlct6BOxtFQL/Waseela-project?node-id=0-1&t=M3GHtk4lMcdbhc5b-1
