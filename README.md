@@ -12,7 +12,8 @@ Waseela aims to create a safe, simple, and supportive digital experience that pr
   👩‍💻 Basmalla Osama Refaat — UX Researcher
   👨‍💻 Waheed Hazem Waheed Elshamaa — UI Designer
   👨‍💻 Mohamed Hamdi Shafeeq Elmezaien — UI Designer
-  👨‍💻 Soma Nasser Abu Zaid Abdellatif — Documentation
+  👨‍💻 Soma Nasser Abu Zaid Abdellatif — Case Study Documentation
+  👨‍💻 Ebrahim Mohamed Abdelrahman — Case Study Documentation
   
 🎓 Instructor
 Eng. Mohamed Kamar
