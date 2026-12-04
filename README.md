@@ -12,44 +12,6 @@ Waseela aims to create a safe, simple, and supportive digital experience that pr
 
 ---
 
-## 👥 Roles & Responsibilities
-
-Our team collaborates throughout the project, sharing responsibilities to ensure a smooth workflow and a consistent design outcome.
-
-- **Project Coordination:** Managing the project timeline, distributing tasks, defining priorities, and monitoring progress.
-
-- **UX Research:** Exploring the market, studying competitors, conducting surveys and interviews, and gathering user insights.
-
-- **UX Analysis:** Interpreting research findings, developing User Personas and Empathy Maps, and uncovering users' needs and challenges.
-
-- **UX Structure & Planning:** Designing User Journeys, conducting Card Sorting, organizing Information Architecture, creating Sitemaps, and mapping User Flows.
-
-- **UI Design:** Developing the visual direction, building the Design System, and designing application interfaces using Figma.
-
-- **Prototyping & Usability Testing:** Creating interactive prototypes, evaluating user interactions, gathering feedback, and refining the overall experience.
-
----
-
-## 📊 KPIs
-
-These indicators help assess the effectiveness of Waseela and measure how well the application supports seniors and meets their families' expectations.
-
-- **Task Success Rate:** Measures the percentage of users who successfully complete essential tasks, such as daily check-ins and managing medication reminders.
-
-- **Task Completion Time:** Evaluates the time users need to perform important actions within the application.
-
-- **User Satisfaction:** Assesses how satisfied seniors and family members are with their overall experience.
-
-- **Ease of Use:** Measures how easily users can understand the interface, navigate between screens, and access key features.
-
-- **Accessibility Effectiveness:** Evaluates how well the interface supports seniors through readable text, clear layouts, and easy-to-use interactive elements.
-
-- **Notification Effectiveness:** Measures how clearly and effectively important reminders and alerts communicate information to family members.
-
-- **User Feedback:** Collects users' comments, difficulties, and suggestions to identify areas that need improvement.
-
----
-
 ## 👥 Team Members
 
 - 👩‍💻 Esraa Mohamed Mohamed Mohamed Khafaga
@@ -137,6 +99,44 @@ Our design journey was structured into six main phases, starting with understand
 - Gather feedback, identify usability issues, and refine the design.
 
 - Develop the final UI Design and create a High-Fidelity Interactive Prototype.
+
+---
+
+## 👥 Roles & Responsibilities
+
+Our team collaborates throughout the project, sharing responsibilities to ensure a smooth workflow and a consistent design outcome.
+
+- **Project Coordination:** Managing the project timeline, distributing tasks, defining priorities, and monitoring progress.
+
+- **UX Research:** Exploring the market, studying competitors, conducting surveys and interviews, and gathering user insights.
+
+- **UX Analysis:** Interpreting research findings, developing User Personas and Empathy Maps, and uncovering users' needs and challenges.
+
+- **UX Structure & Planning:** Designing User Journeys, conducting Card Sorting, organizing Information Architecture, creating Sitemaps, and mapping User Flows.
+
+- **UI Design:** Developing the visual direction, building the Design System, and designing application interfaces using Figma.
+
+- **Prototyping & Usability Testing:** Creating interactive prototypes, evaluating user interactions, gathering feedback, and refining the overall experience.
+
+---
+
+## 📊 KPIs
+
+These indicators help assess the effectiveness of Waseela and measure how well the application supports seniors and meets their families' expectations.
+
+- **Task Success Rate:** Measures the percentage of users who successfully complete essential tasks, such as daily check-ins and managing medication reminders.
+
+- **Task Completion Time:** Evaluates the time users need to perform important actions within the application.
+
+- **User Satisfaction:** Assesses how satisfied seniors and family members are with their overall experience.
+
+- **Ease of Use:** Measures how easily users can understand the interface, navigate between screens, and access key features.
+
+- **Accessibility Effectiveness:** Evaluates how well the interface supports seniors through readable text, clear layouts, and easy-to-use interactive elements.
+
+- **Notification Effectiveness:** Measures how clearly and effectively important reminders and alerts communicate information to family members.
+
+- **User Feedback:** Collects users' comments, difficulties, and suggestions to identify areas that need improvement.
 
 ---
 
