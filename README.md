@@ -172,4 +172,4 @@ Contains the complete UX/UI design process for Waseela, showcasing the full jour
 
 This file documents the entire design process, from the first wireframe to the final interactive prototype, including all the essential UX/UI deliverables.
 
-[View Full UX/UI Design File](https://www.figma.com/design/a7aJyOteNeYlct6BOxtFQL/Waseela-project?node-id=0-1&t=M3GHtk4lMcdbhc5b-1)
+[View Full UX/UI Design File](https://www.figma.com/design/a7aJyOteNeYlct6BOxtFQL/Waseela-project?node-id=422-323&t=koEUR4du7jWvPu8S-1)
